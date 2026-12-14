@@ -1,0 +1,17 @@
+dados/
+node_modules/
+.env
+.env.*
+*.sqlite*
+*.db
+*.log
+*.local
+*.zip
+.DS_Store
+.vscode/
+.idea/
+coverage/
+.cache/
+**/*.webp.json
+**/*.mp4.json
+**/*.glb.json

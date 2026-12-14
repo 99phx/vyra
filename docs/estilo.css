@@ -1,0 +1,188 @@
+/* Pontos unidos ao rosto e ao calçado. */
+.retorno,.acessorios,.retorno img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.acessorios{z-index:3;transition:opacity .24s}
+.returning .acessorios,.turning .acessorios{opacity:0;visibility:hidden}
+.estilo-alvo{position:absolute;left:50%;width:max(20%,50px);height:max(9%,45px);pointer-events:auto;transform:translate(-50%,-50%);z-index:2;cursor:zoom-in}
+.estilo-alvo[data-style=tenis]{width:45%;height:max(7%,40px)}
+.estilo-alvo span{display:inline-flex;align-items:center;gap:7px;position:absolute;left:calc(100% + 13px);top:50%;transform:translateY(-50%);height:37px;padding:0 12px;background:#fffc;color:var(--ink);border-radius:30px;box-shadow:0 3px 16px #1311090d;white-space:nowrap;transition:background .2s,color .2s}
+.estilo-alvo span:before{content:'';position:absolute;right:100%;top:50%;width:21px;height:1px;background:#19171466}
+.estilo-alvo b{font-size:12px;font-weight:500}
+@media(prefers-reduced-motion:no-preference){.zoom .acessorios{animation:appear .48s ease-out .28s backwards}}
+.estilo-alvo:is(:hover,:focus-visible) span{background:#151413;color:#fff}
+.alvo-home{cursor:none}
+.rw__lb[data-pose="1"] [data-style=oculos]{left:36%}
+.rw__lb[data-pose="3"] [data-style=oculos]{left:64%}
+.rw__lb[data-pose="2"] [data-style=oculos]{display:none}
+.rw__lb[data-pose="1"] [data-style=oculos] span{left:auto;right:calc(100% + 13px)}
+.rw__lb[data-pose="1"] [data-style=oculos] span:before{left:100%;right:auto}
+@media (max-width:1140px){
+ .estilo-alvo span{width:36px;height:36px;justify-content:center;gap:0;padding:0}
+ .estilo-alvo b{display:none}
+ .estilo-alvo[data-style=tenis]{width:39%}
+ .estilo-alvo[data-style=tenis] span{left:calc(100% + 6px)}
+ .estilo-alvo[data-style=tenis] span:before{width:12px}
+}
+/* Provador. Mesmo fundo de estúdio e hierarquia das peças. */
+#studio{width:min(960px,100% - 64px);padding:0;border:0;overflow:auto;background:white}
+#studio::backdrop{background:rgb(25 22 20/.28);backdrop-filter:blur(10px)}
+#studio[open]{animation:appear .22s ease}
+.studio-container{display:grid;grid-template-columns:minmax(0,1fr) 348px;min-height:min(600px,86dvh)}
+.studio-foto{position:relative;isolation:isolate;background:radial-gradient(ellipse at 45% 30%,#faf9f6 0%,#e5e1db 100%);overflow:hidden;user-select:none;min-width:0}
+
+.studio-view{position:absolute;z-index:3;background:#fffd;border-radius:40px}
+.eyeshop .studio-caption{display:none}
+.studio-caption{position:absolute;top:26px;left:24px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#38332f;pointer-events:none}
+.studio-details{padding:16px 26px 26px;display:flex;flex-direction:column;min-width:0}
+.studio-top,.studio-intro,.studio-cores,.studio-view{display:flex;align-items:center}
+.studio-top{font-size:13px;gap:22px;border-bottom:1px solid var(--line)}
+.studio-top>button{height:44px;color:var(--muted)}
+.studio-top .icon{margin-left:auto;margin-right:-10px;color:var(--ink)}
+.studio-top [aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+.studio-info{flex:1}
+.studio-intro{justify-content:space-between;padding:27px 0 4px;align-items:start}
+.studio-like{margin-right:-12px}
+.studio-name{font-size:21px;letter-spacing:-.02em;margin:6px 0}
+.studio-value{font-size:14px;min-height:17px}
+.studio-field{margin-top:23px;font-size:13px}
+.studio-field>p{margin-bottom:8px}
+.studio-color{color:var(--muted);padding-left:8px}
+.style-options,.style-sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.style-options button,.style-sizes button{min-height:39px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #ccc;font-size:12px}
+.style-options button{padding:9px 1px}
+.style-options button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 .35px var(--ink)}
+.style-options .amostra-frente{width:75%;height:30px;margin-bottom:6px}
+.style-sizes{grid-template-columns:repeat(5,minmax(0,1fr))}
+.style-sizes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.studio-cores{gap:5px;margin-left:-4px}
+.studio-cores button{display:grid;place-items:center;width:42px;height:42px;border:1px solid transparent;border-radius:50%}
+.studio-cores button:before{content:'';width:32px;aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,var(--cor) 56%,var(--tom) 57%);border:1px solid #0001}
+.studio-cores button[aria-pressed=true]{border-color:var(--ink)}
+.studio-tamanho{font-size:13px;color:var(--muted);margin-top:14px}
+.studio-buy p,.studio-desc{font-size:12px;line-height:1.45;color:var(--muted);margin:15px 0 9px}
+.studio-desc{margin-bottom:0}
+.studio-buy .cta{min-height:52px}
+.palco-tenis,.shoe-loading{width:100%;height:100%;position:absolute;inset:0;display:grid;place-items:center}
+.shoe-loading{background:none;animation:appear .35s ease}
+.shoe-loading .media{background:none;width:75%;height:90%;aspect-ratio:auto}
+.shoe-loading [role=status]{position:absolute;bottom:9px;font-size:12px;color:#524f4b}
+.palco-tenis{inset:40px 0 68px;height:auto}
+.palco-tenis canvas{display:block;position:absolute;width:100%;height:100%;cursor:grab;touch-action:none;outline-offset:-3px}
+.palco-tenis canvas:active{cursor:grabbing}
+.studio-view{bottom:20px;left:50%;transform:translateX(-50%);height:44px;box-shadow:0 5px 30px #37332d13}
+.studio-view button{min-width:44px;height:44px;display:grid;place-items:center;font-size:12px}
+.studio-view [data-orbita=girar]{min-width:90px}
+.studio-view button:hover{color:white;background:var(--ink);border-radius:40px}
+@media(max-width:950px){
+ #studio{width:calc(100% - 32px)}
+ .studio-container{grid-template-columns:minmax(0,1fr) 310px}
+ .studio-details{padding:12px 20px 22px}
+ .studio-name{font-size:19px}
+ .studio-caption{top:20px;left:18px}
+}
+@media(max-width:749px){
+ #studio{width:min(500px,100%);max-height:100dvh;margin:auto auto 0}
+ .studio-container{display:flex;flex-direction:column;position:relative;min-height:auto;padding-top:54px}
+ .studio-details{display:contents}
+ .studio-top{height:54px;position:absolute;inset:0 0 auto;padding-inline:20px;font-size:14px}
+ .studio-top>button{height:100%}
+ .studio-info,.studio-buy{padding-inline:20px}
+ .studio-intro{padding-top:14px}
+ .studio-desc{display:none}
+ .studio-name{font-size:20px;margin:0 0 4px}
+ .studio-value{font-size:13px}
+ .studio-foto{height:clamp(265px,44dvh,435px)}
+ .shoeshop .studio-foto{height:clamp(235px,36dvh,354px)}
+ .studio-caption{font-size:9px;left:14px;top:12px}
+ .eyeshop .studio-caption{display:none}
+ .studio-field{margin-top:10px}
+ .studio-field>p{margin-bottom:5px}
+ .style-options button{padding:6px 0}
+ .style-options .amostra-frente{width:66%;height:24px}
+ .palco-tenis{inset:27px 0 52px}
+ .studio-view{bottom:10px;height:36px}
+ .studio-tamanho{margin-top:4px;font-size:12px}
+ .studio-buy{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+ .studio-buy p{margin:9px 0;font-size:11px}
+ .studio-buy .cta{min-height:48px}
+ .tint{display:flex;gap:12px;align-items:center;justify-content:space-between}
+ .tint>p{margin:0}
+ .studio-cores{gap:0}
+ .studio-cores button{width:38px;height:38px}
+ .studio-cores button:before{width:27px}
+}
+@media(max-width:359px){.studio-cores button{width:34px;height:34px}.studio-color{padding-left:2px}}
+@media(prefers-reduced-motion:reduce){#studio[open]{animation:none}}
+
+.mini-produto img{width:96%;height:100%;object-fit:contain}
+.vistas{position:absolute;z-index:5;top:16px;left:50%;transform:translateX(-50%);display:flex;gap:1px;min-width:max-content;background:#fff;border-radius:32px;padding:3px}
+.vistas button{font-size:12px;padding:0 17px;min-height:38px;border-radius:30px}
+.vistas [aria-pressed=true]{background:var(--ink);color:white}
+.vistas button[aria-pressed=false]:hover{background:var(--light)}
+.vitrine-midia{position:absolute;inset:0}
+.foto-produto{filter:drop-shadow(0 15px 14px #29190825)}
+.vistas:not([hidden])~.vitrine-midia .palco-tenis{top:65px}
+@media(max-width:749px){
+ .vistas{top:8px}
+ .vistas button{font-size:12px;padding:0 13px;min-height:34px}
+ .vistas:not([hidden])~.vitrine-midia .palco-tenis{top:49px}
+}
+
+.mini-produto{display:grid;place-items:center}
+.mini-produto img{object-fit:contain}
+.mini-produto[data-cor="1"] img{filter:grayscale(1) brightness(.23)}
+.mini-produto[data-cor="2"] img{filter:sepia(.32) brightness(.88)}
+.mini-produto[data-cor="3"] img{filter:grayscale(.8) brightness(1.12)}
+.mini-produto[data-cor="4"] img{filter:sepia(1) hue-rotate(303deg) saturate(5) brightness(.45)}
+.style-options .amostra-frente{object-fit:contain}
+
+/* A prova de óculos é exibida somente nesta janela. */
+.prova-rosto,.retrato,.foto-reserva{position:absolute;inset:0;width:100%;height:100%;display:block}
+.retrato,.foto-reserva{object-fit:cover;object-position:50% 43%}
+.retrato{cursor:grab;touch-action:pan-y pinch-zoom}
+.retrato:active{cursor:grabbing}
+.foto-reserva.so-produto{object-fit:contain}
+.folhear,.prova-controles{
+  position:absolute;z-index:2;bottom:19px;left:50%;transform:translateX(-50%);display:flex;align-items:center;
+  background:#fff;border-radius:28px;box-shadow:0 4px 15px #21181724;max-width:calc(100% - 24px);font:600 12px Inter,Helvetica,Arial,sans-serif
+}
+.prova-controles button,.folhear button{min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:25px}
+.prova-controles [data-virar]{width:109px;flex:none}
+.prova-controles button:focus-visible,.folhear button:focus-visible{outline-offset:-4px}
+.prova-controles button:disabled{opacity:.56}
+.prova-controles button:enabled:hover,.folhear button:hover{background:var(--light)}
+.prova-controles .trilho{flex:1;min-width:100px;width:clamp(120px,16vw,188px);padding:0 6px}
+.trilho input{display:block;appearance:none;width:100%;height:42px;margin:0;cursor:ew-resize;background:linear-gradient(to right,#211c19 var(--prova),#bcb9b2 var(--prova)) no-repeat center/100% 2px;touch-action:none}
+.trilho input::-webkit-slider-thumb{appearance:none;border:0;display:block;width:13px;height:13px;border-radius:100%;background:#151413}
+.trilho input::-moz-range-thumb{border:0;width:13px;height:13px;border-radius:100%;background:#151413}
+.trilho input:focus-visible{outline:2px solid #111;outline-offset:-5px}
+.folhear button:first-child svg{transform:rotate(180deg)}
+.folhear span{min-width:112px;text-align:center}
+.studio-foto[data-modo=detalhes] .foto-produto,.filme-produto{position:absolute;inset:64px 0 65px;width:100%;height:calc(100% - 129px);object-fit:contain}
+.studio-foto[data-modo=detalhes]:has(video){background:#fff}
+.vistas{box-shadow:0 3px 8px #15141318}
+.vistas button{min-width:66px}
+@media(max-width:950px) and (min-width:750px){
+ .retrato,.foto-reserva{object-position:center}
+}
+@media(max-width:749px){
+ .prova-controles,.folhear{bottom:10px}
+ .prova-controles .trilho{width:clamp(94px,32vw,164px)}
+ .studio-foto[data-modo=detalhes] .foto-produto,.filme-produto{top:48px;height:calc(100% - 104px)}
+ .shoeshop .studio-foto[data-modo=detalhes]{height:clamp(260px,40dvh,394px)}
+ .eyeshop .studio-foto{height:min(100vw,48dvh,455px);min-height:284px}
+}
+
+@media(max-width:749px) and (max-height:705px){
+ .eyeshop .studio-foto{min-height:0;height:clamp(238px,100dvh - 365px - env(safe-area-inset-bottom),338px)}
+ .studio-intro{padding:8px 0 0}
+ .studio-field{margin-top:6px}
+ .studio-buy p{margin:7px 0}
+ .studio-tamanho{margin-top:0}
+ .prova-controles{bottom:7px}
+}
+@media(max-width:749px) and (max-height:500px){
+ .studio-top{position:sticky;top:0;z-index:10;background:white}
+ .studio-container{padding-top:0}
+ .retrato,.foto-reserva{object-position:50% 39%}
+}
+.prova-transicao{z-index:1;pointer-events:none}

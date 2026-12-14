@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Inverno VYRA. Conheça o moletom Pulso em 3D, explore os looks em 360°, experimente os óculos e personalize os tênis.">
+  <title>VYRA — Passarela</title>
+  <link rel="preload" as="image" href="./midia/inverno-arara.webp" fetchpriority="high">
+  <link rel="icon" href="./midia/vyra.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./estilo.css">
+  <link rel="stylesheet" href="./inicio.css">
+  <link rel="stylesheet" href="./inverno.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="sr" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="recorte-giro" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -9 -9 -9 1 25.25"/>
+        <feComposite in2="SourceGraphic" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="VYRA — Início" data-inicio><img src="./midia/vyra.svg" width="68" height="24" alt=""><span>VYRA</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="./" data-inicio class="so-passarela">Início</a>
+      <a class="so-inicio nav-pulso" href="#pulso">Inverno</a>
+      <a href="?passarela=1" class="so-inicio" data-passarela>Looks</a>
+      <a class="so-inicio nav-edicoes" href="#editoriais">Editoriais</a>
+      <button class="so-inicio" data-loja="tenis">Tênis</button>
+      <button class="so-inicio" data-loja="oculos">Óculos</button>
+      <button id="collection" class="so-passarela">Coleção</button>
+      <button class="desktop guide-link so-passarela">Guia de medidas</button>
+      <button id="show-spin" class="so-passarela" aria-label="Ver o look atual em 360 graus">Ver em 360°</button>
+    </nav>
+    <button class="desktop" id="help">Como comprar</button>
+    <button id="favorites" class="header-heart" aria-label="Meus favoritos"></button>
+    <button id="open-bag" aria-label="Abrir sacola">
+      <svg width="22" height="24" viewBox="0 0 24 26" stroke-width="1.3" aria-hidden="true"><path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/></svg>
+      <span data-cart-count>0</span>
+    </button>
+  </header>
+  <main>
+    <section id="inicio" aria-labelledby="titulo-inicio">
+      <section id="inverno" aria-labelledby="titulo-inicio">
+        <div class="mapa" aria-hidden="true"></div>
+        <div class="inverno-texto">
+          <span class="estacao">Coleção de inverno</span>
+          <h1 id="titulo-inicio">O inverno<br>pede volume.</h1>
+          <svg class="rosa-ventos" viewBox="0 0 28 28" width="23" height="23" aria-hidden="true">
+            <path d="m14 0 1.65 10.2L22 6l-4.2 6.3L28 14l-10.2 1.7L22 22l-6.35-4.2L14 28l-1.65-10.2L6 22l4.2-6.3L0 14l10.2-1.7L6 6l6.35 4.2Z"/>
+          </svg>
+          <p>Moletom amplo, capuz duplo e laranja flúor. Conheça o Pulso, a primeira peça do nosso inverno.</p>
+          <a href="#pulso" class="chamada-pulso">Ver o moletom
+            <svg width="20" height="20" viewBox="0 0 20 20" stroke-width="1.35" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg>
+          </a>
+        </div>
+        <a class="arara" href="#pulso" aria-label="Explorar o moletom Pulso em 3D">
+          <img src="./midia/inverno-arara.webp" width="2800" height="1200" fetchpriority="high" alt="Jaquetas acolchoadas cinza, marfim, preta e laranja em uma arara de aço">
+        </a>
+      </section>
+      <section id="pulso" aria-labelledby="pulso-titulo">
+        <div class="pulso-nome"><h2 id="pulso-titulo" tabindex="-1">Moletom Pulso</h2><p>Laranja flúor</p></div>
+        <div class="pulso-salvar"></div>
+        <div class="palco-pulso">
+          <div class="marca-pulso" aria-hidden="true"><svg viewBox="0 0 1500 1000" width="1500" height="1000" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 112.5 675 C 305 425, 600 181.25, 955 181.25 C 1135 181.25, 1222 262, 1185 384 C 1154 482, 1052 538, 920 538 L 772 538 L 864 400 L 942 400 C 1008 400, 1040 372, 1030 330 C 1020 288, 962 274, 875 292 C 625 344, 422 570, 268 818.75 Z"/><path d="M 742 583 L 935 583 C 1098 583, 1246 612, 1387.5 685 L 1248 818.75 C 1110 732, 955 702, 780 702 L 662 702 Z"/></svg></div>
+          <div class="tecido">
+            <div class="malha"></div>
+            <img class="pulso-foto" src="./midia/pulso-frente.webp" alt="Moletom laranja flúor de corte amplo, com capuz e bolso canguru" draggable="false" loading="lazy">
+          </div>
+          <button class="ponto-pulso capuz" data-costura="capuz" aria-haspopup="dialog">Capuz duplo</button>
+          <button class="ponto-pulso punho" data-costura="punho" aria-haspopup="dialog">Punho canelado</button>
+          <span class="sr" role="status" data-feedback></span>
+        </div>
+        <a class="ir-filmes" href="#no-corpo">Ver no corpo
+          <svg width="19" height="19" viewBox="0 0 20 20" stroke-width="1.4" aria-hidden="true"><path d="M10 2v16M3 11l7 7 7-7"/></svg>
+        </a>
+        <div class="comandos-pulso">
+          <button data-objeto="menos" aria-label="Afastar moletom"><svg width="20" height="20" viewBox="0 0 22 22" stroke-width="1.5" aria-hidden="true"><path d="M4 11h14"/></svg></button>
+          <button data-objeto="girar" aria-pressed="false">
+            <svg width="27" height="22" viewBox="0 0 30 23" stroke-width="1.35" aria-hidden="true"><path d="M13 17C2 16-2 10 5 7c9-5 23-1 23 4 0 3-4 5-9 6m4-4-4 4 4 3"/></svg>
+            <span>Girar em 3D</span>
+          </button>
+          <button data-objeto="mais" aria-label="Ampliar moletom"><svg width="20" height="20" viewBox="0 0 22 22" stroke-width="1.5" aria-hidden="true"><path d="M4 11h14M11 4v14"/></svg></button>
+          <button data-objeto="inicio" aria-label="Restaurar vista frontal" title="Restaurar vista frontal"><svg width="20" height="20" viewBox="0 0 24 24" stroke-width="1.45" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2.2 7.9M4 4v6h6"/></svg></button>
+        </div>
+        <div class="pulso-comprar"><span data-preco></span><button data-pulso>Comprar</button></div>
+      </section>
+      <section id="no-corpo" aria-labelledby="filmes-titulo">
+        <div class="cabeca-secao">
+          <h2 id="filmes-titulo">Pulso no corpo</h2>
+          <button data-pulso>Escolher tamanho</button>
+        </div>
+        <div class="filmes-pulso"></div>
+      </section>
+      <section class="campanha" aria-label="Destaques da coleção" aria-roledescription="carrossel" tabindex="0">
+        <div class="campanha-arte">
+          <img class="ativa" width="2160" height="1215" src="./midia/ensaio-rua.webp" loading="lazy" alt="Jaqueta vinho, top creme e jeans azul entre os prédios da cidade" draggable="false">
+          <img width="2160" height="1215" alt="Jaqueta jeans gelo e top preto à beira da piscina" draggable="false" data-src="verao" aria-hidden="true">
+          <img width="2160" height="1215" alt="Jaqueta índigo sob o flash de uma câmera compacta à noite" draggable="false" data-src="flash" aria-hidden="true">
+          <img width="2160" height="1215" alt="Bomber grafite e jeans carvão em uma pista de skate" draggable="false" data-src="grande-angular" aria-hidden="true">
+          <a data-passarela href="?look=1" aria-label="Abrir o look Vinho urbano"></a>
+        </div>
+        <div class="campanha-texto">
+          <h2 id="titulo-campanha" aria-live="polite" aria-atomic="true">Seu look<br>em 360°.</h2>
+          <a class="acao-inicio" href="?passarela=1" data-passarela><span>Ver os looks</span><svg width="26" height="14" viewBox="0 0 26 14" stroke-width="1.5" aria-hidden="true"><path d="M1 7h24M19 1l6 6-6 6"/></svg></a>
+        </div>
+        <div class="campanha-controle">
+          <span class="contador" aria-hidden="true"><span data-foto-atual>01</span><span class="progresso"></span>04</span>
+          <button data-trocar="-1" aria-label="Destaque anterior"></button>
+          <button data-trocar="1" aria-label="Próximo destaque"></button>
+        </div>
+      </section>
+      <section class="editoriais" id="editoriais" aria-labelledby="titulo-estilos">
+        <div class="cabeca-secao">
+          <h2 id="titulo-estilos">Por estilo</h2>
+          <a class="ir-colecao" href="#colecao">Ver coleção <svg width="16" height="16" viewBox="0 0 16 16" stroke-width="1.3" aria-hidden="true"><path d="M8 1v14M2 9l6 6 6-6"/></svg></a>
+        </div>
+        <div class="edicoes">
+          <a data-passarela href="?look=5"><img width="908" height="1135" src="./midia/ensaio-avenida.webp" alt="Look Sombra na faixa de pedestres" loading="lazy"><span>Streetwear</span></a>
+          <a data-passarela href="?look=4"><img width="908" height="1135" src="./midia/ensaio-orla.webp" alt="Look Concreto no calçadão da praia" loading="lazy"><span>Alto verão</span></a>
+          <a data-passarela href="?look=1"><img width="908" height="1135" src="./midia/ensaio-compacta.webp" alt="Look Vinho urbano fotografado com flash de câmera compacta" loading="lazy"><span>Flash direto</span></a>
+          <a data-passarela href="?look=6"><img width="908" height="1135" src="./midia/ensaio-olho-de-peixe.webp" alt="Look Gelo visto de cima na quadra azul" loading="lazy"><span>Olho de peixe</span></a>
+        </div>
+      </section>
+      <section class="colecao-inicio" id="colecao" aria-labelledby="titulo-colecao">
+        <div class="cabeca-secao">
+          <h2 id="titulo-colecao">Coleção</h2>
+          <div class="categorias" role="group" aria-label="Ver por categoria">
+            <button data-grupo="-1" aria-pressed="true">Looks</button>
+            <button data-grupo="0" aria-pressed="false">Jaquetas</button>
+            <button data-grupo="1" aria-pressed="false">Tops</button>
+            <button data-grupo="2" aria-pressed="false">Jeans</button>
+          </div>
+        </div>
+        <div id="looks-inicio"></div>
+      </section>
+      <section class="atalhos" aria-label="Comprar acessórios">
+        <button data-loja="tenis"><span>Tênis</span><span class="sub-atalho">Explorar em 3D</span></button>
+        <button data-loja="oculos"><span>Óculos</span><span class="sub-atalho">Provar no rosto</span></button>
+      </section>
+      <footer class="rodape">
+        <a href="./" data-inicio aria-label="Voltar ao início"><img src="./midia/vyra.svg" width="54" height="36" alt="VYRA"></a>
+        <button class="guide-link">Guia de medidas</button>
+        <button data-ajuda>Como comprar</button>
+        <span>Loja em teste · Preços ilustrativos</span>
+      </footer>
+    </section>
+    <runway-section hidden id="passarela" class="rw rw--add-icon rw--popup rw--list has-dividers has-border" data-feel="balanced" data-blur="true" data-mblur="true" data-style="ring" data-mstyle="classic" data-fit="true" data-height-mode="original" data-height-vh="100" data-mheight-mode="custom" data-mheight-vh="109" data-reflect="false" data-autoplay="true" data-speed="5000" data-after-add="stay" data-bundle-code="" data-msg-choose="Escolha os tamanhos de [items]" data-msg-error="Tente adicionar a peça novamente." data-msg-soldout="Esgotado">
+      <div class="rw__grid">
+        <section class="rw__left" aria-label="Passarela">
+          <div class="rw__head">
+            <div><h1>Explore os looks.</h1><p>Toque na modelo para girar o look. Use o + para escolher o tamanho.</p></div>
+            <span class="sr" aria-live="polite" aria-atomic="true" data-rw-live></span>
+          </div>
+          <div class="rw__stage" data-rw-stage tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Use as setas ou arraste para mudar o look">
+            <div class="rw__actors"></div>
+            <div class="rw__heroes"></div>
+            <span class="rw__sweep"></span>
+            <span class="rw__cursor" aria-hidden="true"><span>Arraste</span></span>
+            <span class="rw__walk"></span>
+          </div>
+          <div class="rw__controls"></div>
+          <div class="rw__lb" data-rw-lb aria-hidden="true" role="region" aria-label="Detalhes do look" inert></div>
+        </section>
+        <aside class="rw__panel" aria-label="Peças do look">
+          <div class="rw__panel-head"><h2>Neste look</h2><span class="label">3 peças</span></div>
+          <div id="panels"></div>
+        </aside>
+      </div>
+    </runway-section>
+  </main>
+  <dialog id="studio" aria-labelledby="studio-title"></dialog>
+  <dialog id="bag-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="bag-status" role="status" aria-live="polite"></div>
+  <noscript>Ative o JavaScript para navegar pela passarela e montar seu pedido.</noscript>
+</body>
+</html>
